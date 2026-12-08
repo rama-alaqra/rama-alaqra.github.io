@@ -1,4 +1,4 @@
-# Creating-Simple-portfolio-html-css-js-
+# Simple Portfolio (HTML, CSS, JavaScript)
 
 ## Video: 
 
