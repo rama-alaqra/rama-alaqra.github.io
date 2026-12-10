@@ -260,3 +260,6 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
   .demos { grid-template-columns: 1fr; }
   .btn { flex: 1 1 auto; }
 }
+
+/* Dates and years in the display face: the body face slashes its zeros */
+.when, .plain li, .footer { font-family: var(--display); }
